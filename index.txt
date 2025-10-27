@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Roads - Online Bike & Car Booking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color:#f0f4f8;
+        }
+        h1{
+            font-size: 50px;
+        }
+        header {
+            background-color: #81cb83;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            padding: 15px 25px;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #7fd782;
+            color: white;
+        }
+
+        .content {
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        img{
+            height:50vh;
+            width: 120vh;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Safe Roads</h1>
+    <p style="font-size: 25px;">Road trip,can't go quit</p>
+</header>
+
+<nav>
+    <a href="bike-booking.html">Bike Booking</a>
+    <a href="car-booking.html">Car Booking</a>
+    <a href="auto-booking.html">Auto Booking</a>
+    <a href="emergency.html">Emergency Services</a>
+</nav>
+
+<div class="content">
+    <h2>Welcome to Safe Drive</h2>
+    <p>We offer reliable and fast bike and car booking services along with emergency assistance.</p>
+    <img src="shutterstock_600784451.jpg">
+</div>
+
+
+
+<footer>
+    
+    <p>Safe Drive &copy; 2024 | Designed with Safety and Convenience in mind.</p>
+ 
+</footer>
+
+</body>
+</html>

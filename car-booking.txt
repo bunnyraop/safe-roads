@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Booking - Safe Drive</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #4CAF50;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            padding: 15px 25px;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .service {
+            background-color: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .service img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .service h3 {
+            margin: 10px 0;
+        }
+
+        .service p {
+            margin: 5px 0;
+        }
+
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Car Booking Services</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="bike-booking.html">Bike Booking</a>
+    <a href="car-booking.html">Car Booking</a>
+    <a href="auto-booking.html">Auto Booking</a>
+    <a href="emergency.html">Emergency Services</a>
+</nav>
+
+<div class="content">
+    <h2>Available Car Services</h2>
+
+    <!-- Male Driver Section -->
+    <div class="service">
+        <img src="car1.jpg" alt="Car 1">
+        <h3>Car Model: Toyota Corolla</h3>
+        <p><strong>Driver:</strong> John Smith</p>
+        <p><strong>Experience:</strong> 8 years</p>
+        <p><strong>Contact:</strong> 555-123-4567</p>
+        <p><strong>Car Details:</strong> Toyota Corolla, 2018 Model, Excellent condition.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Toyota Corolla with driver John Smith!')">Book Now</button>
+    </div>
+
+    <!-- Lady Driver Section -->
+    <h2>Lady Driver Car Services</h2>
+
+    <div class="service">
+        <img src="lady-car1.jpg" alt="Lady Car 1">
+        <h3>Car Model: Honda City</h3>
+        <p><strong>Driver:</strong> Anita Singh</p>
+        <p><strong>Experience:</strong> 7 years</p>
+        <p><strong>Contact:</strong> 555-789-4563</p>
+        <p><strong>Car Details:</strong> Honda City, 2021 Model, Well-maintained.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Honda City with driver Anita Singh!')">Book Now</button>
+    </div>
+
+    <div class="service">
+        <img src="lady-car2.jpg" alt="Lady Car 2">
+        <h3>Car Model: Hyundai Verna</h3>
+        <p><strong>Driver:</strong> Sunita Rao</p>
+        <p><strong>Experience:</strong> 6 years</p>
+        <p><strong>Contact:</strong> 555-987-6543</p>
+        <p><strong>Car Details:</strong> Hyundai Verna, 2019 Model, Excellent condition.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Hyundai Verna with driver Sunita Rao!')">Book Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>Safe Drive &copy; 2024 | Providing Reliable Bike and Car Services, including Lady Driver Options.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Booking - Safe Drive</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #4CAF50;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            padding: 15px 25px;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .service {
+            background-color: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .service img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .service h3 {
+            margin: 10px 0;
+        }
+
+        .service p {
+            margin: 5px 0;
+        }
+
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bike Booking Services</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="bike-booking.html">Bike Booking</a>
+    <a href="car-booking.html">Car Booking</a>
+    <a href="auto-booking.html">Auto Booking</a>
+    <a href="emergency.html">Emergency Services</a>
+</nav>
+
+<div class="content">
+    <h2>Available Bike Services</h2>
+
+    <!-- Male Driver Section -->
+    <div class="service">
+        <img src="bike1.jpg" alt="Bike 1">
+        <h3>Bike Model: Yamaha FZ</h3>
+        <p><strong>Driver:</strong> John Doe</p>
+        <p><strong>Experience:</strong> 5 years</p>
+        <p><strong>Contact:</strong> 555-123-4567</p>
+        <p><strong>Bike Details:</strong> Yamaha FZ, 2019 Model, Well-maintained.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Yamaha FZ with driver John Doe!')">Book Now</button>
+    </div>
+
+    <!-- Lady Driver Section -->
+    <h2>Lady Driver Bike Services</h2>
+
+    <div class="service">
+        <img src="lady-bike1.jpg" alt="Lady Bike 1">
+        <h3>Bike Model: Honda Activa</h3>
+        <p><strong>Driver:</strong> Priya Sharma</p>
+        <p><strong>Experience:</strong> 4 years</p>
+        <p><strong>Contact:</strong> 555-789-4561</p>
+        <p><strong>Bike Details:</strong> Honda Activa, 2020 Model, Excellent condition.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Honda Activa with driver Priya Sharma!')">Book Now</button>
+    </div>
+
+    <div class="service">
+        <img src="lady-bike2.jpg" alt="Lady Bike 2">
+        <h3>Bike Model: Suzuki Access</h3>
+        <p><strong>Driver:</strong> Neha Verma</p>
+        <p><strong>Experience:</strong> 6 years</p>
+        <p><strong>Contact:</strong> 555-987-6542</p>
+        <p><strong>Bike Details:</strong> Suzuki Access, 2018 Model, Well-maintained.</p>
+        <button class="btn" onclick="alert('Booking confirmed for Suzuki Access with driver Neha Verma!')">Book Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>Safe Drive &copy; 2024 | Providing Quality Bike and Car Services, including Lady Driver Options.</p>
+</footer>
+
+</body>
+</html>
